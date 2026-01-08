@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spice Garden Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+        }
+
+        /* Navbar */
+        header {
+            background: #111;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            color: #ffb703;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ffb703;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            font-size: 1.2rem;
+        }
+
+        .hero button {
+            padding: 12px 30px;
+            background: #ffb703;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .hero button:hover {
+            background: #e09f00;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.2rem;
+            color: #111;
+        }
+
+        /* Menu */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .menu-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-content {
+            padding: 15px;
+        }
+
+        .menu-content h3 {
+            margin-bottom: 10px;
+        }
+
+        .menu-content p {
+            font-size: 0.9rem;
+        }
+
+        .price {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #ff7b00;
+        }
+
+        /* About */
+        .about {
+            background: #f9f9f9;
+            text-align: center;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Spice Garden</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero" id="home">
+    <div>
+        <h2>Delicious Food, Delivered Fresh</h2>
+        <p>Experience authentic flavors & unforgettable taste</p>
+        <button>Order Now</button>
+    </div>
+</div>
+
+<!-- Menu -->
+<section id="menu">
+    <h2 class="section-title">Our Special Menu</h2>
+    <div class="menu">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a">
+            <div class="menu-content">
+                <h3>Chicken Biryani</h3>
+                <p>Rich aromatic rice with tender chicken</p>
+                <div class="price">₹250</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1605475128023-01c1a9b6f2a7">
+            <div class="menu-content">
+                <h3>Paneer Butter Masala</h3>
+                <p>Soft paneer in creamy tomato gravy</p>
+                <div class="price">₹220</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56">
+            <div class="menu-content">
+                <h3>Veg Pizza</h3>
+                <p>Loaded with cheese & fresh vegetables</p>
+                <div class="price">₹300</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+            <div class="menu-content">
+                <h3>Chocolate Dessert</h3>
+                <p>Sweet delight for dessert lovers</p>
+                <div class="price">₹180</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+        Spice Garden is a family-friendly restaurant serving delicious food made from fresh ingredients.
+        Our chefs blend traditional recipes with modern flavors to give you the best dining experience.
+    </p>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>📍 Chennai, India</p>
+    <p>📞 +91 98765 43210</p>
+    <p>📧 spicegarden@email.com</p>
+</section>
+
+<footer>
+    © 2025 Spice Garden Restaurant. All Rights Reserved.
+</footer>
+
+</body>
+</html>
